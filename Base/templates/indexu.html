@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% load static %}
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="{% static 'css/main.css' %}">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+</head>
+<style>
+    .swiper {
+        width: 100%;
+        max-width: 1950px;
+        padding-bottom: 40px;
+        height: 600px;
+    }
+
+    .imga {
+        width: 100%;
+        height: 100%;
+    }
+
+    .uzumni {
+        font-weight: 500;
+    }
+</style>
+
+</head>
+
+<body class="bg-white font-sans text-gray-800">
+    <div class="bg-[#F0F2F5] max-w-[1250px] mx-auto flex">
+
+
+        <h1 class="font-bold p-[5px] uzumni"> <i class="bi bi-geo-alt"></i>Toshkent <i class="bi bi-chevron-down"></i>
+        </h1>
+        <p class="ml-[20px] mt-[5px] text-[15px] uzumni">Topshirish punktlari</p>
+
+        <h1 class="ml-[280px] mt-[5px] text-[15px] text-[#7000FF] uzumni">Sotuvchi bo'ling</h1>
+        <h1 class="ml-[20px] mt-[5px] text-[15px] text-[#7000FF] uzumni">Qabul qilish punktini oching </h1>
+        <h1 class="ml-[20px] mt-[5px] text-[15px] uzumni">Savol-javob</h1>
+        <h1 class="ml-[20px] mt-[5px] text-[15px] uzumni">Mening buyurtmalarim</h1>
+
+        <img class="w50 h50 " src="" alt="">
+
+        <div class="imgas ml-[10px] mt-[5px] flex"><svg data-v-0e8a64de="" width="20" height="20" viewBox="0 0 20 20"
+                fill="none" xmlns="http://www.w3.org/2000/svg" class="ui-icon ">
+                <mask id="mask0_9302_12006" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="20"
+                    height="20">
+                    <path
+                        d="M10 20C15.5228 20 20 15.5228 20 10C20 4.47715 15.5228 0 10 0C4.47715 0 0 4.47715 0 10C0 15.5228 4.47715 20 10 20Z"
+                        fill="#F4F5F5"></path>
+                </mask>
+                <g mask="url(#mask0_9302_12006)">
+                    <rect width="20" height="20" fill="#0099B5"></rect>
+                    <rect y="13" width="20" height="7" fill="#1EB53A"></rect>
+                    <rect y="13" width="20" height="1" fill="#CE1126"></rect>
+                    <rect y="6" width="20" height="1" fill="#CE1126"></rect>
+                    <rect y="6.5" width="20" height="7" fill="white"></rect>
+                </g>
+            </svg>
+            <h1 class="uzumni text-[15px]">O'zbekcha</h1>
+        </div>
+
+
+    </div>
+
+
+    <div class="max-w-[1250px] mx-auto  pb-20">
+        <div class="mt-[25px] flex">
+            <div class="mt-[13px] ">
+                <img class="cursor-pointer w-[230px]" src="/static/img/Screenshot 2026-05-30 095141.png" alt="">
+            </div>
+            <h1 class="text-[#7000FF] rounded-[5px] bg-[#CECCFF] h-[40px] w-[105px] m-[10px] text-center p-[5px]"><i
+                    class="bi bi-wallet p-[10px]"></i>Katalog</h1>
+            <input class="mt-[10px] border w-[482px] h-[40px]" type="text"
+                placeholder="Mahsulotlar va turkumlar izlash"><span
+                class="text-center h-[40px] w-[60px] mt-[10px] p-[8px] bg-[#EDEFF2]"><i
+                    class="bi bi-search mt-[25px]"></i></span>
+
+            <div class="rounded-[5px] ola hover:bg-[#EDEFF2] p-[2px] ml-[10px] h-[40px] w-[120px] mt-[10px] flex"><i
+                    class="bi bi-person text-[22px] "></i>
+                <h1 class="uzumni pl-[10px] mt-[5px]">Kirishcha</h1>
+            </div>
+            <div class="rounded-[5px] ola hover:bg-[#EDEFF2] p-[2px] ml-[10px] h-[40px] w-[130px] mt-[10px] flex"><i
+                    class="bi bi-heart text-[22px] "></i>
+                <h1 class="uzumni pl-[10px] mt-[5px]">Saralangan</h1>
+            </div>
+            <div class="rounded-[5px] ola hover:bg-[#EDEFF2] p-[2px] ml-[10px] h-[40px] w-[120px] mt-[10px] flex"><i
+                    class="bi bi-basket text-[22px] "></i>
+                <h1 class="uzumni pl-[10px] mt-[5px]">Savat</h1>
+            </div>
+        </div>
+
+
+        <div class="px-4 mt-3">
+            <div class="swiper uzum-banner relative">
+                <div class="swiper-wrapper">
+                    {% for swiper in swiper %}
+                    <div class="swiper-slide">
+                        <img class="imga" src="{{ swiper.img.url }}" alt="Swiper">
+                    </div>
+                    {% empty %}
+                    <div class="swiper-slide"><img
+                            src="https://images.uzum.uz/cpndpjfj2e4r4q5a95p0/main_page_swiper.jpg" alt="Default"></div>
+                    {% endfor %}
+                </div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+
+        <div class="px-4 flex mt-10">
+            <h2 class="text-[24px] flex font-bold mb-4">Chegirmalar</h2>
+            <div class="flex p-[10px]">
+
+                {% for narsalar in narsalar %}
+                <div class="relative p-[10px]  rounded-[10px] shadow-sm">
+
+
+                    {% if narsalar.is_end %}
+
+                    <div
+                        class="bg-black w-[70px] text-white text-center h-[35px] cursor-no-drop left-[65px] text-[20px] absolute top-[110px] rounded-[5px]">
+
+                        Tugadi</div>
+                    <button
+                        class=" text-center bg-blue-500 cursor-no-drop absolute z-[999] top-[289px] w-[170px] text-white p-[4px] rounded">
+                        Sotib olish
+                    </button>
+                    {% endif %}
+
+
+                    {% if narsalar.is_cheap %}
+                    <div
+                        class="bg-orange-500 text-white text-center absolute top-[4px] left-[5px] p-[2px]  rounded-[5px] text-[12px] z-10">
+                        Aksiya
+                    </div>
+                    {% endif %}
+                    {% if narsalar.is_bozor %}
+                    <div class="absolute bg-green-600 text-white rounded-[5px] p-[2px] top-[182px]">Bozordan arzon</div>
+                    {% endif %}
+
+                    <img class="w-full h-[200px] object-cover rounded-[10px]" src="{{ narsalar.img.url }}" alt="">
+
+
+                    <div class="mt-3">
+                        <h1 class="text-[14px] font-bold text-[#7f4dff]">{{ narsalar.narxi }} so'm</h1>
+                        <h2 class="text-[12px] line-through text-gray-400">{{ narsalar.skidka }}</h2>
+                        <p class="text-[12px] truncate">{{ narsalar.tavsifi }}</p>
+
+                        <button class="w-full text-center bg-blue-500 text-white mt-[10px] p-[4px] rounded">
+                            Sotib olish
+                        </button>
+                    </div>
+                </div>
+                {% endfor %}
+
+            </div>
+            <div
+                class="swiper-button-next !w-10 !h-10 !bg-white !shadow-md !rounded-full !text-black !right-0 scale-75">
+            </div>
+            <div class="swiper-button-prev !w-10 !h-10 !bg-white !shadow-md !rounded-full !text-black !left-0 scale-75">
+            </div>
+        </div>
+    </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            new Swiper('.uzum-banner', { loop: true, autoplay: { delay: 4000 }, pagination: { el: '.swiper-pagination', clickable: true }, navigation: { nextEl: '.swiper-button-next', prevEl: '.swiper-button-prev' } });
+            new Swiper('.uzum-product-swiper', { slidesPerView: 5, spaceBetween: 20, navigation: { nextEl: '.uzum-product-swiper .swiper-button-next', prevEl: '.uzum-product-swiper .swiper-button-prev' } });
+        });
+    </script>
+<!-- 
+    <button id="my-btn" class="mb-[200px] bg-black text-white px-4 py-2 rounded">Meni bos</button>
+
+    <div id="container" class="flex gap-4 mt-5"></div> -->
+
+    <!-- <script>
+        let btn = document.querySelector("#my-btn");
+        let container = document.querySelector("#container");
+
+        btn.addEventListener("click", () => {
+            container.innerHTML = "";
+            for (let i = 0; i < 3; i++) {
+                let yangidiv = document.createElement("div");
+                yangidiv.style.cssText = "background-color: black; width: 150px; height: 100px; transition: 1s; border-radius: 10px;";
+                container.appendChild(yangidiv);
+            }
+        });
+    </script> -->
+</body>
+
+</html>
+
+<!-- uzum market  -->

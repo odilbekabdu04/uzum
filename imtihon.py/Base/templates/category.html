@@ -1,0 +1,10 @@
+{% extends "base.html" %} {% block content %} {% for olchala in olchalar %}
+<div>
+    {% if olchala.img %}
+    <img src="{{ olchala.img.url }}" alt=""> {% endif %}
+    <h2>{{ olchala.name }} so'm</h2>
+    <p>{{ olchala.narx }}</p>
+    <p>{{ olchala.eskinarh }}</p>
+    <p>{{ olchala.oyiga }}</p>
+</div>
+{% endfor %} {% endblock %}

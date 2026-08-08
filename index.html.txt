@@ -1,0 +1,71 @@
+<!-- <!-- <!-- <!DOCTYPE html>
+<html lang="en">
+{% load static %}
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+
+
+
+    <!-- <div class="katta flex"> -->
+<!-- <h1 class="text-white text-[50px] absolute font-bold leading-12 top-[40px] left-[50px]">If you’re interested in
+            working <br> with us, or collaborating
+            on a <br> project, we’d love to hear
+            from <br> you.</h1>
+        <div class="img">
+            <img class="w-[963px] h-[641px]"
+                src="https://images01.nicepagecdn.com/a1389d7bc73adea1e1c1fb7e/e1bb06e250f35786a022ce6b/pexels-photo-135020.jpeg"
+                alt="">
+        </div>
+        <div class="bg-[#FF6E0E] w-[557px] h-[641px] text-white text-[30px]  text-center pt-[50px]">
+            <h1 class="font-bold">Get in Touch</h1>
+            <div class="bg-[#FF7300] p-6 text-center text-white font-sans text-[#FFF1E7]">
+                <p class="text-xl ">hello@creativeagency.com</p>
+                <p class="text-2xl ">1 (234) 567-8910</p>
+            </div>
+
+            <h1 class="font-bold">Address</h1>
+            <p class="text-[18px]">2865 Monroe Avenue <br>
+                Fort Myers <br>
+                Province full Florida <br>
+                33901</p>
+            <h1 class="text-[18px] mt-[50px]">LinkedIn</h1>
+            <h1 class="text-[18px]">Instagram</h1>
+            <h1 class="text-[18px]">Facebook</h1>
+        </div>
+    </div>
+    <div class="ol bg-[#333333]">
+        <p class="text-[16px] w-100% h-[100px] text-[white]">This site was created with the <span
+                class="text-[#3a4998] text-center  border-b">Nicepage</span></p>
+    </div> -->
+
+
+
+
+
+<!-- <img src="/static/img/𝐍𝐞𝐲𝐦𝐚𝐫 𝐣𝐫 ⚡️.jpg" alt="">
+    <img class="w-[735px] h-[720px]" src="{% static 'img/𝐍𝐞𝐲𝐦𝐚𝐫 𝐣𝐫 ⚡️.jpg' %}" alt=""> -->
+<!-- <div class="w-[300px] h-[200px] bg-black"></div>
+    <button>bos</button>
+    <script src="{% static 'js/main.js' %}"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="{% static 'css/main.css' %}">
+    </head>
+
+    <body>
+        <!-- <img class="w-[800px] h-[600px] mb-[20px]" src="/static/img/call-of-duty-modern-warfare-2-ghost-2022-hd-wallpaper-uhdpaper.com-464@1@h.jpg" alt="">
+    <img class="w-[1280px] h-[720px]" src="{% static 'img/call-of-duty-modern-warfare-2-ghost-2022-hd-wallpaper-uhdpaper.com-464@1@h.jpg' %}" alt="">
+        <div class="bg-[black] w-[300px] h-[300px]"></div>
+        <button>click</button>
+        <script src="{% static 'js/main.js' %}"></script>
+    </body>
+
+
+
+</html> -->

@@ -1,0 +1,73 @@
+1. django nimaligini bilib kelish
+2. hamma fayllar nimaga kerak ekanligini bilib kelish
+
+0.muhutni yarat va activate qil
+1.pip install django
+2.django-admin startproject config .  (startproject uchun)
+3.django-admin startapp Base  (startapp uchun)
+
+
+base papkasi (Asosiy ilova)
+Bu loyihaning asosiy mantiqiy qismi hisoblanadi:
+
+migrations/: Ma'lumotlar ombori (database) bilan bog'liq o'zgarishlar tarixi saqlanadigan joy.
+
+__init__.py: Bu papkani Python paketi sifatida tanitish uchun xizmat qiladi.
+
+admin.py: Django-ning tayyor admin panelida modellaringizni ko'rsatish va boshqarish uchun sozlamalar yoziladi.
+
+apps.py: Ilovaning (base) o'ziga xos konfiguratsiyasi shu yerda bo'ladi.
+
+models.py: Ma'lumotlar omborining strukturasi, ya'ni jadvallar (tables) shu faylda yaratiladi.
+
+tests.py: Kodning to'g'ri ishlashini tekshirish uchun testlar yoziladigan joy.
+
+views.py: Foydalanuvchi so'rovlarini qabul qilib, ularga javob qaytaruvchi funksiya yoki klasslar yoziladi (asosiy mantiq).
+
+config papkasi (Loyiha sozlamalari)
+Bu butun loyihaning "miyasi" bo'lib, umumiy boshqaruvni amalga oshiradi:
+
+__init__.py: Loyihani Python paketi sifatida belgilaydi.
+
+settings.py: Loyihaning eng muhim fayli. Unda ma'lumotlar ombori ulanishi, ulangan ilovalar, vaqt zonasi va boshqa global sozlamalar saqlanadi.
+
+urls.py: Saytdagi manzillar (URL) ro'yxati. Qaysi manzilga kirilganda qaysi funksiya ishlashini shu fayl hal qiladi.
+
+asgi.py va wsgi.py: Loyihani serverga joylashtirish (deployment) uchun kerak bo'ladigan interfeys fayllari.
+
+
+
+
+
+Oddiy qilib aytganda:
+Django — veb-sayt yoki veb-ilovalarni tez va qulay yaratish uchun to'liq "batteries-included" (hamma narsa ichida) framework. Ya'ni, sizga ko'p narsani o'zingiz yozishingiz shart emas, Django allaqachon tayyor yechimlarni beradi.
+Asosiy xususiyatlari:
+
+ORM (Object-Relational Mapper) — Python kod orqali bazaga (PostgreSQL, MySQL, SQLite va h.k.) ishlash mumkin. SQL yozish shart emas.
+Admin panel — loyihangizni boshqarish uchun avtomatik kuchli admin interfeysi yaratiladi (eng mashhur jihatlaridan biri).
+URL routing — sahifalarni chiroyli URL lar bilan boshqarish.
+Template engine — HTML sahifalarni dinamik qilish.
+Security — CSRF, XSS, SQL Injection kabi hujumlardan himoya mexanizmlari o'rnatilgan.
+Authentication — foydalanuvchilar ro'yxatdan o'tishi, login, parol tiklash va h.k. tayyor.
+Form handling — formalarni yaratish va validatsiya qilish juda oson.
+
+Django qayerda ishlatiladi?
+
+Instagram (dastlab)
+Pinterest
+Spotify (qisman)
+Mozilla
+National Geographic
+va yana minglab yirik loyihalar
+
+Afzalliklari:
+
+Tez rivojlanish (Rapid Development)
+Toza va tushunarli kod (MTV pattern — Model, Template, View)
+Katta hamjamiyat va juda ko'p tayyor paketlar (Django Packages)
+Ishonchli va production uchun tayyor
+
+Kamchiliklari:
+
+Biroz "og'ir" (monolit) bo'lishi mumkin
+Kichik loyihalar uchun ortiqcha bo'lishi mumkin (unda Flask yoki FastAPI yaxshiroq)

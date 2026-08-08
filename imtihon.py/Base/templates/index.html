@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+{% load static %}
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="/src/style.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+</head>
+<style>
+    .swiper {
+        border-radius: 15px;
+        margin-top: 30px;
+        margin-left: -15px;
+        width: 1106px;
+        padding-bottom: 30px;
+        height: 382px;
+    }
+</style>
+
+<body>
+
+    <nav class=" bg-[#DA002B]">
+        <div class="w-[1450px] h-[55px] mx-auto flex items-center justify-between">
+            <div class="flex items-center">
+                <h1 class="bg-[white] p-[3px] mr-[10px] text-[#DA002B] w-[153px] h-[30px] rounded-[11px]">0% Muddatli to'lov
+                </h1>
+                <h1 class="border-2 p-[4px] mr-[10px] border-[white] text-white mt-[px] w-[120px] h-[32px] rounded-[11px]">
+                    Chegirmalar
+                </h1>
+                <h1 class="bg-[white] p-[5px] text-[#DA002B] w-[133px] h-[33px] rounded-[11px]">Yutuqli o'yinlar
+                </h1>
+                <h1 class="text-white ml-[30px] text-[18px]">Sayt xaritasi
+                </h1>
+            </div>
+            <div class="flex items-center">
+                <button class="text-white text-xl font-bold">+998 (71) 202 2021</button>
+                <button class="border-2 border-[white] text-white mx-[15px] w-[157px] h-[42px] rounded-[11px]">olcha da
+                    sotish </button>
+                <button class="border-2 border-[#E54C6B] w-[195px] h-[55px] text-xl text-[white]">Ўзб <span
+                        class="ml-[20px] mr-[20px]">O'z</span> Рус</button>
+            </div>
+        </div>
+    </nav>
+    <div class="w-[1450px] h-[125px] mx-auto pt-[40px]">
+        <div class="flex items-center">
+            <img class="w-[102px] h-[30px]" src="https://olcha.uz/_nuxt/plus.lRzD4Jf7.png" alt="">
+            <button class="w-[166px] h-[48px] text-[18px] border-2 ml-[30px] mr-[20px] border-[#000] rounded-[15px]"><span><i
+                        class="fa-solid fa-bars mr-[8px]"></i></span>Katalog</button>
+            <input class="bg-[#F2F2F2] relative w-[693px] rounded-[15px] h-[44px] p-[25px]" type="search" placeholder="Katalogni bo'yicha">
+            <div class="taq relative">
+                <h1 class="w-[74px] absolute left-[-80px] top-[-22px] bg-[#DA002B] flex items-center h-[44px] justify-center  text-[white] text-[19px] rounded-[11px]">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </h1>
+            </div>
+            <div class="taqoslassh ml-[30px] ">
+                <h1 class="ml-[30px] ">
+                    <i class="fa-solid fa-chart-simple text-center"></i>
+                </h1>
+                <p class="ml-[5px] text-[15px]">Taqqoslash</p>
+            </div>
+            <div class="taqoslassh ml-[20px]">
+                <h1 class="ml-[25px] ">
+                    <i class="fa-regular fa-heart"></i>
+                </h1>
+                <p class="text-[15px] ml-[5px] ">Sevimlilar</p>
+            </div>
+            <div class="taqoslassh ml-[20px]">
+                <h1 class="ml-[25px] ">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </h1>
+                <p class="text-[15px] ml-[5px] ">Savatcha</p>
+            </div>
+            <div class="taqoslassh ml-[20px]">
+                <h1 class="ml-[25px] ">
+                    <i class="fa-regular fa-user"></i>
+                </h1>
+                <p class="text-[15px] ml-[5px] ">Kirishcha</p>
+            </div>
+        </div>
+        <div class="pl-[16px] mt-[9px] flex">
+            <div class="swiper uzum-banner relative">
+                <div class="swiper-wrapper">
+                    {% for swiper in swipers %}
+                    <div class="swiper-slide">
+                        <img src="{{ swiper.img.url }}" alt="Swiper">
+                    </div>
+                    {% endfor %}
+                </div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-pagination"></div>
+            </div>
+            <div class="flex w-[304px] h-[384px]  rounded-[15px] mr-[10px] border-[#DA002B] border-[3px] mt-[30px]">
+                <h1 class="text-[18px] font-bold text-[#000] mt-[20px] ml-[20px]">Kun mahsuloti</h1>
+                <p class="border-[#CCC] border-[2px] w-[25px] h-[25px] pl-[1px] rounded-[7px] mt-[20px] ml-[60px]">23
+                </p>
+                <p class="w-[5px] h-[25px] pl-[1px] rounded-[7px] mt-[20px] ">:</p>
+                <p class="border-[#CCC] border-[2px] w-[25px] h-[25px] pl-[1px] rounded-[7px] mt-[20px] ">17</p>
+                <p class="w-[5px] h-[25px] pl-[1px] rounded-[7px] mt-[20px] ">:</p>
+                <p class="border-[#CCC] border-[2px] w-[25px] h-[25px] pl-[1px] rounded-[7px] mt-[20px] ">53</p>
+
+            </div>
+        </div>
+
+
+
+
+
+        <div class="swiper uzum-banner relative">
+            <div class="katta flex">{% for category in categories %}
+                <div class="flex"><a class="text-[#000] font-bold  rounded-full p-[5px]" href="{% url 'category' category.name %}">
+                        {% if category.img %}
+                        <img src="{{ category.img.url }}" alt="" class="w-[128px] h-[128px]  rounded-full">
+                        {% endif %}
+                        {{ category.name }}
+                    </a></div> {% endfor %}
+            </div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-pagination"></div>
+        </div>
+        <img class="rounded-[15px] mb-[50px] mt-[-150px] w-full h-[100px]" src="https://olcha.uz/image/1200x280/homePage/cdn_1/2026-04-15/igBK74J9wvuco6pYFtolTtNrX0FxcXDKLzbbpVlAdBv0EB9w2ziuu488htkK.jpg" alt="">
+        <div>
+            {% for olma in olma %}<img class="w-[228px] h-[328px]  " src="{{ olma.img.url}}" alt="">
+            <h1 class="text-[22px]">{{ olma.name}}</h1>
+            <h1>{{ olma.narx}}</h1>
+            <h1 class="text-[#CCC]">{{ olma.eskinarh}}</h1>
+            <h1>{{ olma.oyiga}}</h1>{% endfor%}
+        </div>
+    </div>
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            new Swiper('.uzum-banner', {
+                loop: true,
+                autoplay: {
+                    delay: 4000
+                },
+                pagination: {
+                    el: '.swiper-pagination',
+                    clickable: true
+                },
+                navigation: {
+                    nextEl: '.swiper-button-next',
+                    prevEl: '.swiper-button-prev'
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
